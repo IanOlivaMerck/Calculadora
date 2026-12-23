@@ -10,3 +10,5 @@ def multiplicacion(factor1: int, factor2: int) -> int:
 
 def division(dividendo: int, divisor: int) -> float:
     print(dividendo/divisor)
+
+# Peligro, no ejecutar este código por sí solo
